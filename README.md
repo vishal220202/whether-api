@@ -22,3 +22,7 @@ Users can check weather details through a simple and user-friendly interface.
 ## Screenshots
 
 ![Weather App Screenshot](screenshorts/home.png)
+
+## project expalnation vidio
+
+[Watch the 2-Minute Project Explanation Video](https://drive.google.com/file/d/1-kEXfvV_vWYSuPLlZ4wW5Y4zcoQfYuXu/view?usp=sharing)
